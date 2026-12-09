@@ -1,4 +1,4 @@
-## How to train
+# How to train
 
 [← Back to the README](../README.md)
 
@@ -6,9 +6,9 @@ This model is not pre-trained; you will need to train it yourself. It is written
 
 | OS | Guide |
 |---|---|
-| Linux | [TRAINING_LINUX.md](docs/train-per-os/TRAINING_LINUX.md) |
-| Windows | [TRAINING_WINDOWS.md](docs/train-per-os/TRAINING_WINDOWS.md) |
-| macOS | [TRAINING_MACOS.md](docs/train-per-os/TRAINING_MACOS.md) (CPU only: no CUDA on macOS) |
+| Linux | [TRAINING_LINUX.md](train-per-os/TRAINING_LINUX.md) |
+| Windows | [TRAINING_WINDOWS.md](train-per-os/TRAINING_WINDOWS.md) |
+| macOS | [TRAINING_MACOS.md](train-per-os/TRAINING_MACOS.md) (CPU only: no CUDA on macOS) |
 
 > [!TIP]
 > It is recommended to use an **NVIDIA GPU** for training, as CUDA is only supported on NVIDIA cards. On AMD, Intel, or Apple hardware, the code will fall back to CPU, which is fine for checking that everything runs but far too slow for real training. Leave off `--features cuda` when building if you are using non-NVIDIA hardware.
